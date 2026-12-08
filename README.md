@@ -63,3 +63,5 @@ This project is built incrementally, phase by phase:
 - [ ] Phase 11 — GitHub Deployment
 
 See `docs/business_problem.md` for the business context and `docs/dataset_selection.md` / `docs/data_dictionary.md` for dataset details.
+## Supply-Chain-Optimization
+An end-to-end Supply Chain Analytics project using Python, MySQL, and Power BI to analyze inventory, warehouse operations, supplier performance, and shipping efficiency, with AI-powered business insights and actionable recommendations.
