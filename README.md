@@ -65,3 +65,21 @@ This project is built incrementally, phase by phase:
 See `docs/business_problem.md` for the business context and `docs/dataset_selection.md` / `docs/data_dictionary.md` for dataset details.
 ## Supply-Chain-Optimization
 An end-to-end Supply Chain Analytics project using Python, MySQL, and Power BI to analyze inventory, warehouse operations, supplier performance, and shipping efficiency, with AI-powered business insights and actionable recommendations.
+
+## AI Assistant
+
+The project includes a Streamlit chat assistant grounded in the calculated KPI artifact at `data/processed/kpi_summary.json`. It can explain revenue, profit, fill rate, delayed orders, category and region performance, monthly trends, supplier watchlists and recommended priorities.
+
+It has two operating modes:
+
+1. **Local KPI mode** works without an API key and returns deterministic, data-grounded answers.
+2. **OpenAI mode** uses the configured model for conversational answers while sending only the aggregated KPI summary, not the raw 200k-row CSV.
+
+Run it from the project root:
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Copy `.env.example` to `.env` and add `OPENAI_API_KEY` to enable OpenAI mode. See [`ai/README.md`](ai/README.md) for setup and example questions.

@@ -6,6 +6,8 @@ venv/
 
 # Environment variables / secrets
 .env
+.streamlit/secrets.toml
+.streamlit/credentials.toml
 
 # Raw data (large files — keep out of git, document how to obtain in docs/)
 data/raw/*.csv
@@ -17,3 +19,6 @@ data/raw/*.csv
 # OS
 .DS_Store
 Thumbs.db
+
+# Local app/runtime files
+*.log
